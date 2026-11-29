@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:20:51+09:00",
+  "updated_at": "2026-11-30T07:05:58+09:00",
   "source": "roxradar tickets-api",
   "scope": "日本＋東・東南アジア",
   "count": 17,
@@ -506,7 +506,6 @@
       "second_sale_jst": null,
       "mix_doubles": "available",
       "divisions_available": [
-        "Women",
         "PRO Men",
         "Doubles Women",
         "Doubles Mixed",
