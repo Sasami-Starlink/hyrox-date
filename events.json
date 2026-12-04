@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:08:24+09:00",
+  "updated_at": "2026-12-04T12:48:11+09:00",
   "source": "roxradar tickets-api",
   "scope": "日本＋東・東南アジア",
   "count": 17,
@@ -187,6 +187,7 @@
         "Women",
         "PRO Women",
         "Doubles Men",
+        "Doubles Women",
         "Doubles PRO Women",
         "Relay Men",
         "Relay Women",
@@ -543,10 +544,6 @@
       "second_sale_jst": null,
       "mix_doubles": "available",
       "divisions_available": [
-        "Men",
-        "Women",
-        "PRO Men",
-        "PRO Women",
         "Doubles Men",
         "Doubles Women",
         "Doubles Mixed",
@@ -555,8 +552,6 @@
         "Relay Men",
         "Relay Women",
         "Relay Mixed",
-        "Adaptive Men",
-        "Adaptive Women",
         "Spectator"
       ],
       "detail_url": "https://alerts.roxradar.com/hyrox-ticket-status",
