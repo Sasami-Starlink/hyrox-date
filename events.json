@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:55:38+09:00",
+  "updated_at": "2026-12-14T14:31:56+09:00",
   "source": "roxradar tickets-api",
   "scope": "日本＋東・東南アジア",
   "count": 17,
@@ -119,7 +119,6 @@
       "second_sale_jst": null,
       "mix_doubles": "available",
       "divisions_available": [
-        "Men",
         "Women",
         "PRO Men",
         "PRO Women",
@@ -474,7 +473,7 @@
       "event_start": "2026-12-10",
       "event_end": "2026-12-13",
       "venue": "Malaysia International Trade and Exhibition Centre (MITEC)",
-      "ticket_status": "sold_out",
+      "ticket_status": "past",
       "sale_date": "2026-07-23",
       "sale_start_jst": "2026-07-23T19:00+09:00",
       "second_sale_jst": "2026-08-20T19:00+09:00",
