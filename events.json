@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:18:44+09:00",
+  "updated_at": "2026-12-15T20:56:27+09:00",
   "source": "roxradar tickets-api",
   "scope": "日本＋東・東南アジア",
   "count": 17,
@@ -198,7 +198,6 @@
       "divisions_available": [
         "Women",
         "PRO Women",
-        "Doubles Women",
         "Relay Men",
         "Relay Women",
         "Adaptive Men",
@@ -410,7 +409,6 @@
       "second_sale_jst": null,
       "mix_doubles": "sold_out",
       "divisions_available": [
-        "Doubles Women",
         "Doubles PRO Women",
         "Relay Men",
         "Relay Mixed",
