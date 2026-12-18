@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:38:35+09:00",
+  "updated_at": "2026-12-18T18:02:42+09:00",
   "source": "roxradar tickets-api",
   "scope": "日本＋東・東南アジア",
   "count": 17,
@@ -46,12 +46,14 @@
       "event_start": "2027-01-20",
       "event_end": "2027-01-25",
       "venue": "INTEX Osaka",
-      "ticket_status": "sold_out",
+      "ticket_status": "on_sale",
       "sale_date": "2026-09-10",
       "sale_start_jst": "2026-09-10T18:00+09:00",
       "second_sale_jst": null,
-      "mix_doubles": "sold_out",
+      "mix_doubles": "available",
       "divisions_available": [
+        "Doubles Women",
+        "Doubles Mixed",
         "Adaptive Men",
         "Adaptive Women",
         "Spectator"
@@ -194,11 +196,9 @@
       "sale_date": "2026-08-27",
       "sale_start_jst": "2026-08-27T19:00+09:00",
       "second_sale_jst": "2026-09-14T19:00+09:00",
-      "mix_doubles": "available",
+      "mix_doubles": "sold_out",
       "divisions_available": [
         "PRO Women",
-        "Doubles Women",
-        "Doubles Mixed",
         "Relay Men",
         "Relay Women",
         "Adaptive Men",
