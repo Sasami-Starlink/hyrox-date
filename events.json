@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:02:34+09:00",
+  "updated_at": "2026-12-20T17:55:58+09:00",
   "source": "roxradar tickets-api",
   "scope": "日本＋東・東南アジア",
   "count": 17,
@@ -129,7 +129,6 @@
         "Relay Men",
         "Relay Women",
         "Relay Mixed",
-        "Adaptive Men",
         "Adaptive Women",
         "Spectator"
       ],
@@ -409,8 +408,6 @@
       "mix_doubles": "sold_out",
       "divisions_available": [
         "Relay Mixed",
-        "Adaptive Men",
-        "Adaptive Women",
         "Spectator"
       ],
       "detail_url": "https://alerts.roxradar.com/hyrox-ticket-status",
