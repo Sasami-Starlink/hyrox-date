@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:10:39+09:00",
+  "updated_at": "2026-12-31T19:02:24+09:00",
   "source": "roxradar tickets-api",
   "scope": "日本＋東・東南アジア",
   "count": 17,
@@ -194,11 +194,10 @@
       "second_sale_jst": "2026-09-14T19:00+09:00",
       "mix_doubles": "available",
       "divisions_available": [
-        "Women",
         "PRO Women",
-        "Doubles Men",
         "Doubles Women",
         "Doubles Mixed",
+        "Doubles PRO Women",
         "Relay Men",
         "Relay Women",
         "Spectator"
@@ -406,9 +405,8 @@
       "sale_date": "2026-10-01",
       "sale_start_jst": "2026-10-01T20:00+09:00",
       "second_sale_jst": null,
-      "mix_doubles": "available",
+      "mix_doubles": "sold_out",
       "divisions_available": [
-        "Doubles Mixed",
         "Doubles PRO Women",
         "Spectator"
       ],
